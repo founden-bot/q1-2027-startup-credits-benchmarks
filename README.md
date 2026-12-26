@@ -79,3 +79,11 @@ Licensed under CC BY 4.0. Please cite as: `Data from StartupPerks (https://start
 - **Startup Credits Open to Bootstrapped Founders 2027 ($0 VC Required):** https://doi.org/10.5281/zenodo.25652556
 - **AI, GPU and Cloud Credits for Startups 2027:** https://doi.org/10.5281/zenodo.25652611
 - **Full Q1 2027 Open Dataset & Benchmarks:** https://doi.org/10.5281/zenodo.25645496
+
+
+## Q1 2027 High-Impact Partner & Renewal Quick Links
+
+- **Full Matrix:** [benchmarks/q1-2027-highest-value-stack-and-document-renewals.md](benchmarks/q1-2027-highest-value-stack-and-document-renewals.md)
+- **Document & 1099-NEC Renewals (Feb 1 deadline, $2,000 threshold):** [DocHub](https://startupperks.co/programs/dochub-free-plan?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-benchmarks), [pdfFiller](https://startupperks.co/programs/pdffiller-free-trial?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-benchmarks), [SignNow](https://startupperks.co/programs/signnow-free-trial?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-benchmarks), [Papermark](https://startupperks.co/programs/papermark-data-rooms-free-trial?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-benchmarks) ([Calculator](https://startupperks.co/document-renewals?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-benchmarks))
+- **Spend, Newsletter & Partner Ops:** [Navan](https://startupperks.co/programs/navan-business-free?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-benchmarks), [Kit](https://startupperks.co/programs/kit-free-plan?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-benchmarks), [PartnerStack](https://startupperks.co/programs/partnerstack-partnerstack-for-startups?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-benchmarks), [Rippling](https://startupperks.co/programs/rippling-for-startups-months-free-promo?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-benchmarks), [Mercury](https://startupperks.co/programs/mercury-business-banking-new-account-cash-bonus?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-benchmarks)
+- **Sponsor Q1 Founder Placements ($250 / 30 days self-serve):** https://startupperks.co/sponsor?utm_source=github&utm_medium=referral&utm_campaign=q1-2027-benchmarks
