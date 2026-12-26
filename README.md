@@ -50,3 +50,11 @@ Paste any iframe snippet below into an accelerator portal, Notion wiki, Webflow 
 Licensed under CC BY 4.0. Please cite as: `Data from StartupPerks (https://startupperks.co), licensed CC BY 4.0.`
 
 *Some of the links are from our partners. We might earn a commission if you click one.*
+
+## AI Assistant & CLI Integrations (Claude, Gemini CLI, Cursor, ChatGPT, Perplexity)
+
+- **Google Gemini CLI Extension (v1.2.0):** `gemini extensions install https://github.com/founden-bot/startupperks-claude-plugin`
+- **Claude Code / Desktop Plugin:** `/plugin install startupperks --marketplace founden-bot/startupperks-claude-plugin`
+- **Remote MCP Server (No Auth):** `https://startupperks.co/mcp` (setup guide: https://startupperks.co/mcp-server)
+- **Live 94-Offer 2027 Stack Savings & Renewal Calculator:** https://startupperks.co/stack-calculator?mode=renewal
+- **Full Open Dataset Repo (v2027.1):** https://github.com/founden-bot/startup-credits-2027-dataset
