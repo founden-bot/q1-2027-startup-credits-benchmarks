@@ -8,6 +8,17 @@ Source-cited Q1 2027 benchmark of verified checkout promo codes, incorporation d
 - **Live Markdown API:** https://startupperks.co/api/feeds/q1-2027-collections?slug=q1-2027-newly-incorporated-us-llc&format=markdown
 - **Last verified:** 2026-12-26
 
+## Year-End US Incorporation Timing Cutoff (Dec 26, 2026 to Jan 4, 2027)
+
+Two statutory calendar cutoffs change what a new US company pays and how fast it can open a bank account during the final week of December 2026 (verified against primary agency instructions on 2026-12-26):
+
+1. **Delaware LLC $400 annual tax cutoff (before Jan 1, 2027):** Under Delaware Division of Corporations LLC/LP/GP Franchise Tax Instructions, Delaware assesses its full **$400 annual LLC tax with no proration** for any calendar year in which an LLC exists, even for one day. Forming a Delaware LLC on Dec 30 incurs an extra $400 tax bill for 2026; waiting until Jan 1 avoids it. (Delaware corporations are prorated under Delaware Code Title 8, section 503(d), so this $400 cliff applies specifically to LLCs.)
+2. **IRS online EIN outage (Dec 29, 2026 2:00 p.m. ET to Jan 4, 2027 6:00 a.m. ET):** The IRS online EIN Assistant is offline during year-end maintenance. Founders applying during that window must fax Form SS-4 (IRS instructions state roughly 4 business days turnaround). The EIN itself is free either way.
+
+- **Order of accounts for forming a US company:** https://startupperks.co/start/forming
+- **US LLC formation comparison & verified partner codes:** https://startupperks.co/best/free-llc-formation
+- **Newly incorporated Jan 2027 US LLC 21-offer collection:** https://startupperks.co/collections/q1-2027-newly-incorporated-us-llc
+
 ## Verified Checkout Promo Codes (Incorporation, Cloud, Ads, Recruiting & Ops)
 
 Every code below is verified directly against the software maker or its partner dashboard and drops automatically from StartupPerks if unverified for 30 days or past its expiry date.
