@@ -60,3 +60,10 @@ Licensed under CC BY 4.0. Please cite as: `Data from StartupPerks (https://start
 - **Remote MCP Server (No Auth):** `https://startupperks.co/mcp` (setup guide: https://startupperks.co/mcp-server)
 - **Live 94-Offer 2027 Stack Savings & Renewal Calculator:** https://startupperks.co/stack-calculator?mode=renewal
 - **Full Open Dataset Repo (v2027.1):** https://github.com/founden-bot/startup-credits-2027-dataset
+
+## Peer-Citable Zenodo DOI Snapshots (Updated Dec 26, 2026)
+
+- **US Startup Formation Stack 2027 (Jan 1 Delaware $400 Tax Cutoff, IRS EIN Window & 25 Codes):** https://doi.org/10.5281/zenodo.25652504
+- **Startup Credits Open to Bootstrapped Founders 2027 ($0 VC Required):** https://doi.org/10.5281/zenodo.25652556
+- **AI, GPU and Cloud Credits for Startups 2027:** https://doi.org/10.5281/zenodo.25652611
+- **Full Q1 2027 Open Dataset & Benchmarks:** https://doi.org/10.5281/zenodo.25645496
