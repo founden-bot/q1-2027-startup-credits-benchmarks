@@ -2,8 +2,8 @@
 
 Open, source-cited Q1 2027 benchmarks of startup cloud credits, AI/GPU grants, SaaS renewal alternatives, and accelerator cohort perk collections curated by [StartupPerks](https://startupperks.co).
 
-- **Catalog tracked:** 3,235 startup programs across 2,664 providers (258 with provider-stated USD values)
-- **Verified Q1 2027 collections:** 6 cohort stacks (76 verified offers across 6 budget tracks)
+- **Catalog tracked:** 3,236 startup programs across 2,665 providers (258 with provider-stated USD values)
+- **Verified Q1 2027 collections:** 7 cohort stacks (including Newly Incorporated US LLC & C-Corp) + 25 verified checkout promo codes
 - **Snapshot verified:** 2026-12-26
 - **Citable Zenodo DOI Snapshot (2026-12-26):** https://doi.org/10.5281/zenodo.25645496 (https://zenodo.org/records/25645496)
 - **License:** CC BY 4.0 (free to cite, mirror, or embed with attribution to https://startupperks.co)
@@ -16,6 +16,7 @@ Open, source-cited Q1 2027 benchmarks of startup cloud credits, AI/GPU grants, S
 | No-VC & Bootstrapped Credits (2027) | $0 VC required cloud, banking, e-sign, data rooms & dev tiers | [benchmarks/no-vc-bootstrapped-credits-2027.md](benchmarks/no-vc-bootstrapped-credits-2027.md) | [Bootstrapped Collection](https://startupperks.co/collections/q1-2027-bootstrapped-founders) |
 | Accelerator Cohort Week-1 Stack (2027) | US, Europe/UK & global Week-1 accounts + iframe embed widgets | [benchmarks/accelerator-cohort-week-1-stack-2027.md](benchmarks/accelerator-cohort-week-1-stack-2027.md) | [Accelerator Collection](https://startupperks.co/collections/q1-2027-accelerator-cohort-week-1) |
 | SaaS Renewal Switching Matrix (2027) | Cutting DocuSign, Acrobat, DocSend, cloud, CRM & payroll renewals | [benchmarks/saas-renewal-alternatives-2027.md](benchmarks/saas-renewal-alternatives-2027.md) | [2027 Stack Calculator](https://startupperks.co/stack-calculator?mode=renewal) |
+| Newly Incorporated US LLC & Verified Promo Codes (2027) | Firstbase, doola, Clemta, Numeral, Mercury, Airwallex, SignNow, Rippling & verified codes | [benchmarks/newly-incorporated-us-llc-promo-codes-2027.md](benchmarks/newly-incorporated-us-llc-promo-codes-2027.md) | [Verified Promo Codes](https://startupperks.co/promo-codes) |
 
 ## Zero-Signup Embeddable 2027 Collections (For Accelerators & Communities)
 
@@ -23,6 +24,7 @@ Paste any iframe snippet below into an accelerator portal, Notion wiki, Webflow 
 
 | Collection | Region | Eligibility | Offers | Interactive Page | Live Markdown API |
 | --- | --- | --- | --- | --- | --- |
+| Newly Incorporated US LLC & C-Corp (2027) | US & Global forming in US | Newly formed LLCs & C-Corps | 21 | [Open](https://startupperks.co/collections/q1-2027-newly-incorporated-us-llc) | [Markdown](https://startupperks.co/api/feeds/q1-2027-collections?slug=q1-2027-newly-incorporated-us-llc&format=markdown) |
 | Bootstrapped & Indie (2027) | Global & US | $0 VC or accelerator required | 14 | [Open](https://startupperks.co/collections/q1-2027-bootstrapped-founders) | [Markdown](https://startupperks.co/api/feeds/q1-2027-collections?slug=q1-2027-bootstrapped-founders&format=markdown) |
 | Accelerator Cohort Week-1 (2027) | US & Global | Pre-seed, Seed & Cohort-backed | 16 | [Open](https://startupperks.co/collections/q1-2027-accelerator-cohort-week-1) | [Markdown](https://startupperks.co/api/feeds/q1-2027-collections?slug=q1-2027-accelerator-cohort-week-1&format=markdown) |
 | AI, LLM & GPU Credits (2027) | Global | Bootstrapped to Series A | 13 | [Open](https://startupperks.co/collections/q1-2027-ai-and-gpu-startups) | [Markdown](https://startupperks.co/api/feeds/q1-2027-collections?slug=q1-2027-ai-and-gpu-startups&format=markdown) |
