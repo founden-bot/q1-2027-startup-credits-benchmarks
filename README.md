@@ -5,6 +5,7 @@ Open, source-cited Q1 2027 benchmarks of startup cloud credits, AI/GPU grants, S
 - **Catalog tracked:** 3,235 startup programs across 2,664 providers (258 with provider-stated USD values)
 - **Verified Q1 2027 collections:** 6 cohort stacks (76 verified offers across 6 budget tracks)
 - **Snapshot verified:** 2026-12-26
+- **Citable Zenodo DOI Snapshot (2026-12-26):** https://doi.org/10.5281/zenodo.25645496 (https://zenodo.org/records/25645496)
 - **License:** CC BY 4.0 (free to cite, mirror, or embed with attribution to https://startupperks.co)
 
 ## Q1 2027 Benchmark Guides
