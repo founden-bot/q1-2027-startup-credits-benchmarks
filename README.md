@@ -42,6 +42,18 @@ Paste any iframe snippet below into an accelerator portal, Notion wiki, Webflow 
 - **Remote MCP Server & Claude Plugin:** https://startupperks.co/mcp | https://github.com/founden-bot/startupperks-claude-plugin
 - **Local Repo Data Snapshots:** [data/q1-2027-collections.json](data/q1-2027-collections.json), [data/q1-2027-stacks.json](data/q1-2027-stacks.json), [data/q1-2027-benchmarks.csv](data/q1-2027-benchmarks.csv)
 
+## Key Q1 2027 US Incorporation & Filing Dates (Verified Dec 26, 2026)
+
+- **January 1, 2027 (Delaware LLC $400 cutoff):** Delaware assesses an LLC its full $400 annual franchise tax for any year it exists, even one day. Forming on or after January 1 avoids 2026 tax. ([US formation account path](https://startupperks.co/start/forming))
+- **December 29, 2026 to January 4, 2027 (IRS online EIN outage):** The IRS online EIN application is unavailable from 2 pm ET Dec 29 to 6 am ET Jan 4. Faxing Form SS-4 takes about 4 business days (requires a return fax number).
+- **February 1, 2027 (Form 1099-NEC deadline, $2,000 threshold):** For tax years after 2025, the IRS 1099-NEC reporting threshold increased from $600 to $2,000, due Monday, February 1, 2027. ([2027 W-9/1099 & e-sign switch calculator](https://startupperks.co/document-renewals))
+
+## Weekly Founder Perks Email & RSS Feed
+
+- **Subscribe free (every Thursday):** https://startupperks.co/newsletter
+- **Read this week's live issue:** https://startupperks.co/newsletter/sample
+- **RSS 2.0 feed (for Feedly, Inoreader, Slack/Discord `#perks` bots):** https://startupperks.co/newsletter/feed.xml
+
 ## For SaaS Startup-Program Managers
 
 - Submit a verified startup credit, free plan, or discount for free listing: https://startupperks.co/list-your-program
