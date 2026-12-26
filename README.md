@@ -1,2 +1,51 @@
-# q1-2027-startup-credits-benchmarks
-Verified Q1 2027 startup credits, SaaS renewal alternatives, and accelerator cohort perk benchmarks (Markdown, JSON, CSV, CC BY 4.0) by StartupPerks.co
+# Q1 2027 Startup Credits, Perks & SaaS Renewal Benchmarks
+
+Open, source-cited Q1 2027 benchmarks of startup cloud credits, AI/GPU grants, SaaS renewal alternatives, and accelerator cohort perk collections curated by [StartupPerks](https://startupperks.co).
+
+- **Catalog tracked:** 3,235 startup programs across 2,664 providers (258 with provider-stated USD values)
+- **Verified Q1 2027 collections:** 6 cohort stacks (76 verified offers across 6 budget tracks)
+- **Snapshot verified:** 2026-12-26
+- **License:** CC BY 4.0 (free to cite, mirror, or embed with attribution to https://startupperks.co)
+
+## Q1 2027 Benchmark Guides
+
+| Benchmark | Focus | Direct File | Live Interactive Surface |
+| --- | --- | --- | --- |
+| Cloud, LLM & GPU Startup Credits (2027) | AWS, BytePlus, Vultr, Runpod, LLM APIs & agent platforms | [benchmarks/cloud-and-ai-credits-2027.md](benchmarks/cloud-and-ai-credits-2027.md) | [AI & GPU Collection](https://startupperks.co/collections/q1-2027-ai-and-gpu-startups) |
+| No-VC & Bootstrapped Credits (2027) | $0 VC required cloud, banking, e-sign, data rooms & dev tiers | [benchmarks/no-vc-bootstrapped-credits-2027.md](benchmarks/no-vc-bootstrapped-credits-2027.md) | [Bootstrapped Collection](https://startupperks.co/collections/q1-2027-bootstrapped-founders) |
+| Accelerator Cohort Week-1 Stack (2027) | US, Europe/UK & global Week-1 accounts + iframe embed widgets | [benchmarks/accelerator-cohort-week-1-stack-2027.md](benchmarks/accelerator-cohort-week-1-stack-2027.md) | [Accelerator Collection](https://startupperks.co/collections/q1-2027-accelerator-cohort-week-1) |
+| SaaS Renewal Switching Matrix (2027) | Cutting DocuSign, Acrobat, DocSend, cloud, CRM & payroll renewals | [benchmarks/saas-renewal-alternatives-2027.md](benchmarks/saas-renewal-alternatives-2027.md) | [2027 Stack Calculator](https://startupperks.co/stack-calculator?mode=renewal) |
+
+## Zero-Signup Embeddable 2027 Collections (For Accelerators & Communities)
+
+Paste any iframe snippet below into an accelerator portal, Notion wiki, Webflow site, or founder community page. Every collection stays synced with verified provider terms automatically.
+
+| Collection | Region | Eligibility | Offers | Interactive Page | Live Markdown API |
+| --- | --- | --- | --- | --- | --- |
+| Bootstrapped & Indie (2027) | Global & US | $0 VC or accelerator required | 14 | [Open](https://startupperks.co/collections/q1-2027-bootstrapped-founders) | [Markdown](https://startupperks.co/api/feeds/q1-2027-collections?slug=q1-2027-bootstrapped-founders&format=markdown) |
+| Accelerator Cohort Week-1 (2027) | US & Global | Pre-seed, Seed & Cohort-backed | 16 | [Open](https://startupperks.co/collections/q1-2027-accelerator-cohort-week-1) | [Markdown](https://startupperks.co/api/feeds/q1-2027-collections?slug=q1-2027-accelerator-cohort-week-1&format=markdown) |
+| AI, LLM & GPU Credits (2027) | Global | Bootstrapped to Series A | 13 | [Open](https://startupperks.co/collections/q1-2027-ai-and-gpu-startups) | [Markdown](https://startupperks.co/api/feeds/q1-2027-collections?slug=q1-2027-ai-and-gpu-startups&format=markdown) |
+| Europe, UK & Global (2027) | Europe, UK, Canada & Global | Bootstrapped to Series A | 12 | [Open](https://startupperks.co/collections/q1-2027-eu-uk-global-founders) | [Markdown](https://startupperks.co/api/feeds/q1-2027-collections?slug=q1-2027-eu-uk-global-founders&format=markdown) |
+| Solo & Micro-SaaS (2027) | Global & US | Self-funded / Bootstrapped | 12 | [Open](https://startupperks.co/collections/q1-2027-solo-and-micro-saas) | [Markdown](https://startupperks.co/api/feeds/q1-2027-collections?slug=q1-2027-solo-and-micro-saas&format=markdown) |
+| B2B GTM, Hiring & Ops (2027) | US & Global | Revenue-funded, Angel & VC | 14 | [Open](https://startupperks.co/collections/q1-2027-b2b-gtm-and-ops) | [Markdown](https://startupperks.co/api/feeds/q1-2027-collections?slug=q1-2027-b2b-gtm-and-ops&format=markdown) |
+
+## Machine-Readable Feeds & AI Assistant Endpoints
+
+- **Full Open Dataset (JSON / CSV):** https://startupperks.co/data (https://startupperks.co/api/dataset, https://startupperks.co/api/dataset?format=csv)
+- **Q1 2027 Budget Tracks JSON Feed:** https://startupperks.co/api/feeds/q1-2027-stacks
+- **Q1 2027 Collections JSON & Markdown Feed:** https://startupperks.co/api/feeds/q1-2027-collections
+- **JSON Feed 1.1 & Atom XML:** https://startupperks.co/feed.json | https://startupperks.co/feed.xml
+- **LLM Reference & OpenAPI:** https://startupperks.co/llms.txt | https://startupperks.co/llms-full.txt | https://startupperks.co/openapi.json
+- **Remote MCP Server & Claude Plugin:** https://startupperks.co/mcp | https://github.com/founden-bot/startupperks-claude-plugin
+- **Local Repo Data Snapshots:** [data/q1-2027-collections.json](data/q1-2027-collections.json), [data/q1-2027-stacks.json](data/q1-2027-stacks.json), [data/q1-2027-benchmarks.csv](data/q1-2027-benchmarks.csv)
+
+## For SaaS Startup-Program Managers
+
+- Submit a verified startup credit, free plan, or discount for free listing: https://startupperks.co/list-your-program
+- Book a verified Q1 2027 30-day category placement ($250 via Stripe) or featured founder walkthrough ($500): https://startupperks.co/sponsor
+
+## Citation & License
+
+Licensed under CC BY 4.0. Please cite as: `Data from StartupPerks (https://startupperks.co), licensed CC BY 4.0.`
+
+*Some of the links are from our partners. We might earn a commission if you click one.*
