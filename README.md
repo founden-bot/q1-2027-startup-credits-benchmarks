@@ -8,6 +8,14 @@ Open, source-cited Q1 2027 benchmarks of startup cloud credits, AI/GPU grants, S
 - **Citable Zenodo DOI Snapshot (2026-12-26):** https://doi.org/10.5281/zenodo.25645496 (https://zenodo.org/records/25645496)
 - **License:** CC BY 4.0 (free to cite, mirror, or embed with attribution to https://startupperks.co)
 
+## Should you commit to annual billing?
+
+[Download the editable software renewal worksheet for Excel](https://raw.githubusercontent.com/founden-bot/q1-2027-startup-credits-benchmarks/main/StartupPerks-Q1-2027-renewals.xlsx) or [compare current startup offers online](https://startupperks.co/stack-calculator?mode=renewal&utm_source=github&utm_medium=worksheet&utm_campaign=week_one_2027).
+
+At $30 per month per seat, a 20% discount on an annual plan with a ten-seat minimum breaks even at eight active seats. If you only need six, monthly billing saves $720 over the year.
+
+The worksheet compares up to 12 quotes. Enter your own seat counts, switching fees and approved credits in **My budget**. The formulas run locally. Share a blank copy with your cohort so each team can keep its own prices private.
+
 ## Q1 2027 Benchmark Guides
 
 | Benchmark | Focus | Direct File | Live Interactive Surface |
