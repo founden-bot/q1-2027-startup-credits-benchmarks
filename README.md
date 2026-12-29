@@ -1,5 +1,7 @@
 # Q1 2027 Startup Credits, Perks & SaaS Renewal Benchmarks
 
+> **This is a snapshot of December 26, 2026.** The lists we keep up to date are written again twice a day: [startup credits](https://github.com/founden-bot/Startup-Credits-2027), [startup discounts](https://github.com/founden-bot/Startup-Discounts-and-Promo-Codes-2027) and [ad credits for new advertisers](https://github.com/founden-bot/Ad-Credits-2027).
+
 Open, source-cited Q1 2027 benchmarks of startup cloud credits, AI/GPU grants, SaaS renewal alternatives, and accelerator cohort perk collections curated by [StartupPerks](https://startupperks.co).
 
 - **Catalog tracked:** 3,236 startup programs across 2,665 providers (258 with provider-stated USD values)
