@@ -10,6 +10,13 @@ Open, source-cited Q1 2027 benchmarks of startup cloud credits, AI/GPU grants, S
 - **Citable Zenodo DOI Snapshot (2026-12-26):** https://doi.org/10.5281/zenodo.25645496 (https://zenodo.org/records/25645496)
 - **License:** CC BY 4.0 (free to cite, mirror, or embed with attribution to https://startupperks.co)
 
+
+## New (Dec 30, 2026): 418 Verified Direct-Claim Q1 2027 Startup Deals
+
+- Full verified direct-claim index (incorporation, banking, cloud/AI credits, payroll, SaaS): **[Q1-2027-VERIFIED-DEALS.md](./Q1-2027-VERIFIED-DEALS.md)**
+- Machine-readable 418-offer datasets: [`data/q1-2027-verified-startup-deals.csv`](./data/q1-2027-verified-startup-deals.csv) | [`data/q1-2027-verified-startup-deals.json`](./data/q1-2027-verified-startup-deals.json)
+- Interactive Q1 2027 Stage-Track Stack Finder: **[startupperks.co/deals](https://startupperks.co/deals?utm_source=github&utm_medium=readme&utm_campaign=q1-2027-deals)** (filter by `New US LLC / C-Corp`, `AI & GPU Startup`, `Seed / Hiring Team`, `Bootstrapped / Indie`, or `Non-US / EU / UK`).
+
 ## Should you commit to annual billing?
 
 [Download the editable software renewal worksheet for Excel](https://raw.githubusercontent.com/founden-bot/q1-2027-startup-credits-benchmarks/main/StartupPerks-Q1-2027-renewals.xlsx) or [compare current startup offers online](https://startupperks.co/stack-calculator?mode=renewal&utm_source=github&utm_medium=worksheet&utm_campaign=week_one_2027).
