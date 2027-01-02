@@ -1,6 +1,6 @@
 # Q1 2027 Startup Credits, Perks & SaaS Renewal Benchmarks
 
-> **This is a snapshot of December 26, 2026.** The lists we keep up to date are written again twice a day: [startup credits](https://github.com/founden-bot/Startup-Credits-2027), [startup discounts](https://github.com/founden-bot/Startup-Discounts-and-Promo-Codes-2027) and [ad credits for new advertisers](https://github.com/founden-bot/Ad-Credits-2027).
+> **Updated January 2, 2027.** The lists we keep up to date are written again twice a day: [startup credits](https://github.com/founden-bot/Startup-Credits-2027), [startup discounts](https://github.com/founden-bot/Startup-Discounts-and-Promo-Codes-2027) and [ad credits for new advertisers](https://github.com/founden-bot/Ad-Credits-2027).
 
 Open, source-cited Q1 2027 benchmarks of startup cloud credits, AI/GPU grants, SaaS renewal alternatives, and accelerator cohort perk collections curated by [StartupPerks](https://startupperks.co).
 
@@ -10,6 +10,15 @@ Open, source-cited Q1 2027 benchmarks of startup cloud credits, AI/GPU grants, S
 - **Citable Zenodo DOI Snapshot (2026-12-26):** https://doi.org/10.5281/zenodo.25645496 (https://zenodo.org/records/25645496)
 - **License:** CC BY 4.0 (free to cite, mirror, or embed with attribution to https://startupperks.co)
 
+
+
+## January 2, 2027 Verified Startup Credit Eligibility Update
+
+- **Full 33-Program 2027 Eligibility Matrix (AWS, Google Cloud, Azure, Cloudflare, Banking, Accounting, Payroll & Document Workflow):** see [`benchmarks/2027-startup-credit-eligibility-matrix.md`](benchmarks/2027-startup-credit-eligibility-matrix.md) (machine-readable JSON & CSV in `data/`).
+- **Live Q1 2027 Startup Formation & First-Accounts Hub:** https://startupperks.co/start
+- **2027 Developer & Billing Head-to-Head Comparisons:** [Cursor vs Kiro vs GitHub Copilot Startup Credits](https://startupperks.co/vs/cursor-vs-kiro-vs-github-copilot-startup-credits) | [Stripe Invoicing vs Numeral vs FreshBooks](https://startupperks.co/vs/stripe-invoicing-vs-numeral-vs-freshbooks-startup-billing)
+- **Active January 2027 Verified Deals (checked Jan 2, 2027):** Superlist `SUPERNEW27` (40% off yearly, ends Jan 7), Calilio (20.27% cashback + 20% off annual, ends Jan 10), RingCentral (6 months free, ends Jan 11), Synthesia (76% off first month / 54% off first year, ends Jan 11), Cloudways `WELCOME27` (ends Jan 15), Meshy `XMASGIFT70` (70% off annual, ends Jan 20).
+- **Zero-Auth MCP Server for Claude, Cursor, Grok & AI Agents:** `https://startupperks.co/api/mcp` ([Documentation](https://startupperks.co/mcp-server) | [mcp.tc Listing](https://mcp.tc/i/startupperks) | [A2A Registry](https://www.a2a-registry.org/agent/co.startupperks.startupperks)).
 
 ## New (Dec 30, 2026): 418 Verified Direct-Claim Q1 2027 Startup Deals
 
