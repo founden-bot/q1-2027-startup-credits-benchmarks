@@ -7,6 +7,7 @@ Open, source-cited Q1 2027 benchmarks of startup cloud credits, AI/GPU grants, S
 - **Catalog tracked:** 3,236 startup programs across 2,665 providers (258 with provider-stated USD values)
 - **Verified Q1 2027 collections:** 7 cohort stacks (including Newly Incorporated US LLC & C-Corp) + 25 verified checkout promo codes
 - **Snapshot verified:** 2026-12-26
+- **Q1 2027 DocuSign, Adobe Acrobat & DocSend Renewal Switch Benchmarks (W-9 / 1099):** [docusign-adobe-docsend-renewals-2027.md](./docusign-adobe-docsend-renewals-2027.md) ([Interactive Calculator](https://startupperks.co/document-renewals))
 - **Citable Zenodo DOI Snapshot (2027-01-02):** https://doi.org/10.5281/zenodo.25887359 (https://zenodo.org/records/25887359; prior Dec 26, 2026 snapshot: https://doi.org/10.5281/zenodo.25645496)
 - **License:** CC BY 4.0 (free to cite, mirror, or embed with attribution to https://startupperks.co)
 
