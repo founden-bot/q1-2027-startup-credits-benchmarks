@@ -7,7 +7,7 @@ Open, source-cited Q1 2027 benchmarks of startup cloud credits, AI/GPU grants, S
 - **Catalog tracked:** 3,236 startup programs across 2,665 providers (258 with provider-stated USD values)
 - **Verified Q1 2027 collections:** 7 cohort stacks (including Newly Incorporated US LLC & C-Corp) + 25 verified checkout promo codes
 - **Snapshot verified:** 2026-12-26
-- **Citable Zenodo DOI Snapshot (2026-12-26):** https://doi.org/10.5281/zenodo.25645496 (https://zenodo.org/records/25645496)
+- **Citable Zenodo DOI Snapshot (2027-01-02):** https://doi.org/10.5281/zenodo.25887359 (https://zenodo.org/records/25887359; prior Dec 26, 2026 snapshot: https://doi.org/10.5281/zenodo.25645496)
 - **License:** CC BY 4.0 (free to cite, mirror, or embed with attribution to https://startupperks.co)
 
 
@@ -18,7 +18,7 @@ Open, source-cited Q1 2027 benchmarks of startup cloud credits, AI/GPU grants, S
 - **Live Q1 2027 Startup Formation & First-Accounts Hub:** https://startupperks.co/start
 - **2027 Developer & Billing Head-to-Head Comparisons:** [Cursor vs Kiro vs GitHub Copilot Startup Credits](https://startupperks.co/vs/cursor-vs-kiro-vs-github-copilot-startup-credits) | [Stripe Invoicing vs Numeral vs FreshBooks](https://startupperks.co/vs/stripe-invoicing-vs-numeral-vs-freshbooks-startup-billing)
 - **Active January 2027 Verified Deals (checked Jan 2, 2027):** Superlist `SUPERNEW27` (40% off yearly, ends Jan 7), Calilio (20.27% cashback + 20% off annual, ends Jan 10), RingCentral (6 months free, ends Jan 11), Synthesia (76% off first month / 54% off first year, ends Jan 11), Cloudways `WELCOME27` (ends Jan 15), Meshy `XMASGIFT70` (70% off annual, ends Jan 20).
-- **Zero-Auth MCP Server for Claude, Cursor, Grok & AI Agents:** `https://startupperks.co/api/mcp` ([Documentation](https://startupperks.co/mcp-server) | [mcp.tc Listing](https://mcp.tc/i/startupperks) | [A2A Registry](https://www.a2a-registry.org/agent/co.startupperks.startupperks)).
+- **Zero-Auth MCP & A2A v0.3.0 Server for Claude, Cursor, Grok & AI Agents:** MCP `https://startupperks.co/api/mcp`, A2A JSON-RPC `https://startupperks.co/api/a2a`, AI Catalog `https://startupperks.co/.well-known/ai-catalog.json`, Server Card `https://startupperks.co/.well-known/mcp/server-card.json` ([Documentation](https://startupperks.co/mcp-server) | [mcp.tc Listing](https://mcp.tc/i/startupperks) | [A2A Registry](https://www.a2a-registry.org/agent/co.startupperks.startupperks)).
 
 ## New (Dec 30, 2026): 418 Verified Direct-Claim Q1 2027 Startup Deals
 
@@ -104,7 +104,7 @@ Licensed under CC BY 4.0. Please cite as: `Data from StartupPerks (https://start
 - **US Startup Formation Stack 2027 (Jan 1 Delaware $400 Tax Cutoff, IRS EIN Window & 25 Codes):** https://doi.org/10.5281/zenodo.25652504
 - **Startup Credits Open to Bootstrapped Founders 2027 ($0 VC Required):** https://doi.org/10.5281/zenodo.25652556
 - **AI, GPU and Cloud Credits for Startups 2027:** https://doi.org/10.5281/zenodo.25652611
-- **Full Q1 2027 Open Dataset & Benchmarks:** https://doi.org/10.5281/zenodo.25645496
+- **Full Q1 2027 Open Dataset & Benchmarks (Jan 2, 2027):** https://doi.org/10.5281/zenodo.25887359 (Dec 26, 2026 archive: https://doi.org/10.5281/zenodo.25645496)
 
 
 ## Q1 2027 High-Impact Partner & Renewal Quick Links
